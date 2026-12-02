@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Анімація — ЛР №12</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style type="text/css">
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: linen;
+    }
+    .anim-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      align-items: center;
+      min-height: 140px;
+    }
+    .button {
+      background: lightslategrey;
+      border-radius: 2px;
+      display: inline-block;
+      color: #ffffff;
+      cursor: pointer;
+      font-size: 0.9em;
+      letter-spacing: 0.15em;
+      padding: 1em 2em 1.1em;
+      position: relative;
+      text-decoration: none;
+      text-transform: uppercase;
+      margin-top: 50px;
+      animation: bouncing 0.5s cubic-bezier(0.1, 0.25, 1, 1) 0s infinite alternate both;
+    }
+    .button.pulse {
+      background: slateblue;
+      animation: pulse-scale 1.2s ease-in-out 0s infinite alternate both;
+    }
+    .button.tilt {
+      background: teal;
+      animation: tilt-move 1.4s linear 0s infinite alternate both;
+    }
+    @keyframes bouncing {
+      0% { bottom: 0; box-shadow: 0 0 5px rgba(0, 0, 0, 0.5); }
+      100% { bottom: 35px; box-shadow: 0 35px 35px rgba(0, 0, 0, 0.15); }
+    }
+    @keyframes pulse-scale {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.12); }
+    }
+    @keyframes tilt-move {
+      0% { transform: rotate(-4deg); }
+      100% { transform: rotate(4deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <p><strong>animation — ключові кадри</strong></p>
+  <div class="anim-row">
+    <a href="#" class="button">Bouncing</a>
+    <a href="#" class="button pulse">Pulse</a>
+    <a href="#" class="button tilt">Tilt</a>
+  </div>
+
+  <p style="margin-top: 30px;"><a href="../index.html">На головну</a> | Автор: Khandus K | <time>02-12-2026</time></p>
+
+</body>
+</html>

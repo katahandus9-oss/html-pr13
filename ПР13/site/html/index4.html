@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D-анімація — ЛР №12</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style type="text/css">
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: linen;
+    }
+    #stage {
+      margin: 2em auto;
+      padding: 20px;
+      max-width: 600px;
+      background: rgba(0, 0, 0, 0.5);
+      perspective: 1200px;
+    }
+    #spinner {
+      background: rgba(0, 0, 0, 0.5);
+      text-align: center;
+      color: #ffffff;
+      padding: 16px;
+      margin: 0;
+      animation-name: spinner;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+      animation-duration: 6s;
+      transform-style: preserve-3d;
+    }
+    #spinner:hover {
+      animation-play-state: paused;
+    }
+    @keyframes spinner {
+      from { transform: rotateY(0deg); }
+      to { transform: rotateY(360deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="stage">
+    <p id="spinner">АНІМАЦІЯ З ОБЕРТАННЯМ</p>
+  </div>
+
+  <p style="text-align: center;"><a href="../index.html">На головну</a> | Автор: Khandus K | <time>02-12-2026</time></p>
+
+</body>
+</html>
